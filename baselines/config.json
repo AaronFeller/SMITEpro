@@ -1,5 +1,5 @@
 {
-  "historical_dir": "proteinGym/singleMutant/2026-02-27_softSqLoss_16batch_1e-3_cosineannealing_PEFT",
+  "historical_dir": "external/historical_predictions",
   "assay_dir": "datasets/DMS_ProteinGym_substitutions/cv_folds_singles_substitutions",
   "zero_shot_dir": "proteinGym/singleMutant/zeroshot_predictions",
   "manifest_dir": "baselines/splits",

@@ -1,0 +1,11 @@
+method,top_assays
+evolvepro,8
+full_four_term,22
+entropy_mse_ranking_no_kl,22
+kl_mse_ranking_no_entropy,22
+kl_ranking,21
+ranking_with_dropout,22
+ranking_entropy_no_dropout,22
+kl_entropy_mse_no_ranking,21
+unregularized_ranking,19
+smitepro_ranking_entropy_dropout,24

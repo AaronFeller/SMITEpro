@@ -1,0 +1,60 @@
+{
+  "analysis": "Prospective HpaB SMITEpro-EVOLVEpro candidate selection",
+  "training_data": "hpab/training.csv",
+  "final_candidates": "hpab/candidates.csv",
+  "training_rows": {
+    "total": 387,
+    "retained_measured": 330,
+    "derived_residual": 57,
+    "single_site_relative_to_row_background": 370,
+    "multi_site_relative_to_row_background": 17
+  },
+  "pooled_across_backgrounds": true,
+  "seeds": [101, 202, 303],
+  "backgrounds": {
+    "WT": "",
+    "A199P": "A199P",
+    "I29V_A199P": "I29V:A199P",
+    "I29V_A199P_D354K": "I29V:A199P:D354K",
+    "I29V_A199P_D354K_G122A": "I29V:A199P:D354K:G122A",
+    "I29V_A199P_D354K_H454Q_H372P": "I29V:A199P:D354K:H454Q:H372P"
+  },
+  "smitepro": {
+    "base_model": "esmc_300m",
+    "steps": 50,
+    "learning_rate": 0.001,
+    "weight_decay": 0.05,
+    "eta_min": 0.00001,
+    "train_batch_size": 16,
+    "inference_batch_size": 32,
+    "lora_rank": 8,
+    "lora_alpha": 16,
+    "lora_dropout": 0.1,
+    "margin": 0.1,
+    "entropy_beta": 0.1,
+    "context_mask_probability": 0.15,
+    "target_scale_95th_percentile_absolute": 13.88,
+    "target_clip": [-1.0, 1.0]
+  },
+  "evolvepro": {
+    "embedding": "mean-pooled frozen base ESMC",
+    "regressor": "RandomForestRegressor",
+    "n_estimators": 100,
+    "criterion": "friedman_mse",
+    "random_state": 1
+  },
+  "candidate_selection": {
+    "substitutions_per_position": 19,
+    "sequence_length": 520,
+    "exclusion": "Remove every candidate whose full mutated sequence occurs in any training row",
+    "normalization": "Min-max scale each model within each seed/background candidate pool and average equally",
+    "per_site_filter": "Keep the highest-ensemble-scoring substitution at each position",
+    "per_seed_shortlist": 100,
+    "minimum_seed_support": 2,
+    "final_per_background": 20,
+    "primary_order": "Ascending mean rank across supported seed runs",
+    "secondary_order": "Descending consensus priority score",
+    "total_candidates": 120,
+    "experimentally_assayed": 119
+  }
+}

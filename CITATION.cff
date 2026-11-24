@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use SMITEpro, please cite the software and associated manuscript."
+title: "SMITEpro: Site-Masked Inference Tuning for Engineering Proteins"
+version: 0.1.0
+type: software
+url: "https://github.com/AaronFeller/SMITEpro"
+license: MIT
+authors:
+  - family-names: Feller
+    given-names: Aaron L.
+  - family-names: Madrigal Harrison
+    given-names: Isa
+  - family-names: Woolley
+    given-names: Phillip R.
+  - family-names: Gutierrez
+    given-names: Daniel
+  - family-names: Ellington
+    given-names: Andrew D.
+  - family-names: Wilke
+    given-names: Claus O.

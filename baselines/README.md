@@ -1,8 +1,8 @@
 # Single-round manuscript baselines
 
-The authoritative run is
-`proteinGym/singleMutant/2026-02-27_softSqLoss_16batch_1e-3_cosineannealing_PEFT`,
-as identified by its `01_table_analysis.ipynb`. Training observations are recovered
+The authoritative final result table is
+`results/proteinGym/figure3_summary.csv`.
+Training observations are recovered
 by subtracting the saved unscreened prediction IDs from each original singles-only
 assay. No fresh sampling, iterative rounds, or label-guided selection occurs.
 Every method consumes the same immutable, checksum-validated manifest for
