@@ -13,8 +13,6 @@ SMITEpro adapts ESMC-300M to a functional assay using site-masked LoRA tuning an
 - Final HpaB training, candidate, measurement, summary, and stability tables.
 - Small plotting and summary-regeneration scripts.
 
-Bulk per-variant ProteinGym predictions, model checkpoints, notebooks, historical metric dumps, Prism reconciliation files, and exploratory analyses are intentionally excluded.
-
 ## Setup
 
 Python 3.12 and a CUDA-compatible PyTorch environment are recommended for model training and inference.
