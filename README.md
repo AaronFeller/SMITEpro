@@ -1,6 +1,6 @@
 # SMITEpro
 
-Code, final result tables, and experimental summaries for **Steering protein language models at single-residue resolution accelerates low-$N$ protein engineering**.
+Code, final result tables, and experimental summaries for **Steering protein language models at single-residue resolution accelerates low-N protein engineering**.
 
 SMITEpro adapts ESMC-300M to a functional assay using site-masked LoRA tuning and a squared-target dynamic-margin ranking loss. The released ensemble averages independently min–max-normalized SMITEpro and EVOLVEpro predictions.
 
