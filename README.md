@@ -1,6 +1,6 @@
 # SMITEpro
 
-Code, final result tables, experimental summaries, and manuscript files accompanying **Steering protein language models at single-residue resolution accelerates low-$N$ protein engineering**.
+Code, final result tables, and experimental summaries for **Steering protein language models at single-residue resolution accelerates low-$N$ protein engineering**.
 
 SMITEpro adapts ESMC-300M to a functional assay using site-masked LoRA tuning and a squared-target dynamic-margin ranking loss. The released ensemble averages independently min–max-normalized SMITEpro and EVOLVEpro predictions.
 
@@ -11,7 +11,6 @@ SMITEpro adapts ESMC-300M to a functional assay using site-masked LoRA tuning an
 - Final ProteinGym summary tables for Figures 2 and 3.
 - Final developmental-ablation counts and the 34-assay ID mapping.
 - Final HpaB training, candidate, measurement, summary, and stability tables.
-- Manuscript source and the seven manuscript-referenced figures.
 - Small plotting and summary-regeneration scripts.
 
 Bulk per-variant ProteinGym predictions, model checkpoints, notebooks, historical metric dumps, Prism reconciliation files, and exploratory analyses are intentionally excluded.
@@ -40,7 +39,7 @@ Input CSV columns:
 
 Outputs include SMITEpro, EVOLVEpro, zero-shot, and equal-weight ensemble scores.
 
-## Regenerate manuscript figures
+## Regenerate local figure outputs
 
 The included final summary tables are sufficient; no GPU or bulk predictions are required.
 
@@ -48,7 +47,7 @@ The included final summary tables are sufficient; no GPU or bulk predictions are
 bash reproduce_figures.sh
 ```
 
-This regenerates Figures 2–5 and supplementary HpaB panels into `manuscript/figures/`.
+This regenerates local Figure 2–5 and supplementary HpaB panels under `manuscript/figures/`. The entire `manuscript/` directory is excluded from the public repository snapshot.
 
 ## Regenerate the Figure 3 summary from external archives
 
@@ -76,7 +75,6 @@ For full baseline runs, extract `baselines/splits.tar.gz` under `baselines/` and
 - `results/proteinGym/`: Figure 2 site-partition metrics and the 106-assay Figure 3 summary.
 - `developmental/`: final ablation counts and exact 21-assay overlap mapping.
 - `hpab/`: final prospective training, candidates, replicate measurements, variant summaries, prior activities, and stability predictions. See `hpab/README.md`.
-- `manuscript/`: manuscript source, bibliography, LaTeX class files, and referenced figures.
 
 ## License and citation
 

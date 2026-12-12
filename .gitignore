@@ -30,6 +30,9 @@ events.out.tfevents.*
 wandb/
 lightning_logs/
 
+# Private manuscript and locally generated publication figures
+/manuscript/
+
 # LaTeX build intermediates
 *.aux
 *.blg
